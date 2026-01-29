@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1752632264 source:d:\desktop\tooba akram_01_cs1\project\main.cpp
+	<iostream>
+	<conio.h>
+	<string>
+	<vector>
+	<fstream>
+
+1752802135 source:d:\desktop\tooba akram_01_cs1\project in functions\main.cpp
+	<iostream>
+	<conio.h>
+	<string>
+	<vector>
+	<fstream>
+
+1753524155 source:d:\desktop\tooba akram_01_cs1\project in functions1\main.cpp
+	<iostream>
+	<conio.h>
+	<string>
+	<fstream>
+	<cctype>
+
